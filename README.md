@@ -1,4 +1,14 @@
-## Hi there 👋
+## Hi, I'm Ye Htut Oo (Eros)
+
+Web developer from Myanmar, based in Malaysia.
+Studying Software Engineering at APU.
+
+I build websites and manage social media for
+education businesses.
+
+**Currently learning:** HTML, CSS, JavaScript  
+**Working with:** WordPress, AI tools  
+**Contact:** Yehtutoo.web@gmail.com
 
 <!--
 **yehtutoo-dev/yehtutoo-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
